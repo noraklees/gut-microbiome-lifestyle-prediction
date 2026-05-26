@@ -1,4 +1,4 @@
-# Predicting Shannon alpha diversity from lifestyle factors in the American Gut Project
+# Lifestyle factors and gut microbiome diversity in the American Gut Project: a demographic moderation analysis
 
 This repository contains the code, processed data, and results for a bachelor's thesis in Data Science and Society. The central question is which lifestyle factors predict Shannon alpha diversity in the American Gut Project (AGP), and whether those predictive relationships differ across demographic subgroups defined by age, BMI, sex, and country of residence. The novel contribution is the demographic moderation analysis, not global prediction in isolation.
 
